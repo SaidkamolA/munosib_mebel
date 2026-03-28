@@ -1,0 +1,32 @@
+@import './styles/fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer utilities {
+  .serif-numbers {
+    font-family: 'Noto Serif', Georgia, serif;
+  }
+
+  .ambient-shadow {
+    box-shadow: 0px 24px 48px rgba(24, 29, 26, 0.06);
+  }
+
+  .glass-nav {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+}
